@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine tomatige Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <button id="theme-toggle">Modus wechseln</button>
+        
+        <header>
+            <h1>Willkommen auf meiner <span class="neon-text">Seite</span></h1>
+            <p>Hier findest du all meine wichtigen Links.</p>
+        </header>
+
+        <main class="links-grid">
+            <a href="https://github.com/deinname" class="link-card neon-border">
+                <h3>GitHub</h3>
+                <p>Mein Code & Projekte</p>
+            </a>
+            <a href="https://instagram.com/deinname" class="link-card neon-border">
+                <h3>Instagram</h3>
+                <p>Fotos & Lifestyle</p>
+            </a>
+            <a href="https://twitter.com/deinname" class="link-card neon-border">
+                <h3>X / Twitter</h3>
+                <p>Gedanken & Updates</p>
+            </a>
+            <a href="mailto:deine@mail.de" class="link-card neon-border">
+                <h3>Kontakt</h3>
+                <p>Schreib mir eine E-Mail</p>
+            </a>
+        </main>
+    </div>
+
+    <script>
+        const btn = document.getElementById('theme-toggle');
+        btn.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+        });
+    </script>
+</body>
+</html>
